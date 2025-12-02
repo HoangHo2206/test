@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mùa Giáng Sinh Của Em - Gây quỹ từ thiện</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- NÚT CHATBOT -->
+    <div class="chatbot-button" id="chatbotBtn">
+        <img src="images/logo2.jpg" alt="CLB" class="chatbot-logo">
+    </div>
+
+    <!-- KHUNG CHATBOT -->
+    <div class="chatbot-window" id="chatbotWindow">
+        <div class="chatbot-header">
+            <span>🎄 Chat hỗ trợ</span>
+            <button id="chatbotClose">✖</button>
+        </div>
+        <div class="chatbot-body" id="chatbotBody">
+            <div class="chatbot-msg bot">
+                Xin chào! Bạn cần hỗ trợ thông tin về chương trình "Mùa Giáng Sinh Của Em" không? 🎅
+            </div>
+        </div>
+        <div class="chatbot-input">
+            <input type="text" id="chatbotInput" placeholder="Nhập tin nhắn...">
+            <button id="chatbotSend">Gửi</button>
+        </div>
+    </div>
+
+    <!-- Hiệu ứng tuyết -->
+    <div class="snow-background" id="snow-background"></div>
+
+    <!-- HEADER -->
+    <header>
+        <div class="header-content">
+            <div class="header-top">
+
+                <div class="logo-container">
+                    <div class="logo-small">🎄</div>
+                    <div class="logo">Mùa Giáng Sinh Của Em</div>
+                    <div class="santa-hat">🎅</div>
+                </div>
+
+                <div class="logo-container">
+                    <img src="images/logo2.jpg" class="logo-small-img">
+                    <div class="logo">&nbsp;CLB Công Tác Xã Hội</div>
+                </div>
+
+                <div class="logo-container">
+                    <img src="images/logo1.jpg" class="logo-small-img">
+                    <div class="logo">&nbsp;ĐH Văn Hiến</div>
+                </div>
+
+            </div>
+
+            <p>Chung tay vì ngày mai tươi đẹp 👐</p>
+			<p>
+    🌐 Facebook CLB CTXH:
+    <a href="https://www.facebook.com/clbcongtacxahoivh" target="_blank" style="color: #ffd700; font-weight: bold;">
+        https://www.facebook.com/clbcongtacxahoivh
+    </a>
+</p>
+
+            <nav>
+                <ul>
+                    <li><a href="#intro">🎀 Giới thiệu</a></li>
+                    <li><a href="#products">🛍️ Sản phẩm</a></li>
+                    <li><a href="#cart">🛒 Giỏ hàng</a></li>
+                    <li><a href="#video">🎬 Video</a></li>
+                    <li><a href="#slider">🖼 Hình ảnh</a></li>
+                    <li><a href="#about">ℹ️ Về chúng tôi</a></li>
+                    <li><a href="#contact">📞 Liên hệ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <!-- Giới thiệu -->
+        <section id="intro">
+    <h2>🎄 Giới thiệu chương trình</h2>
+    <div class="intro">
+        <p>
+            “Mùa Giáng Sinh Của Em” là chương trình thiện nguyện do 
+            <b>CLB Công tác Xã hội – Trường Đại học Văn Hiến</b> tổ chức, 
+            hướng đến việc mang lại một mùa lễ ấm áp, yêu thương và đầy ý nghĩa cho 
+            các em nhỏ có hoàn cảnh khó khăn.
+        </p>
+
+        <p>
+            Website gây quỹ được xây dựng nhằm giúp mọi người dễ dàng theo dõi hoạt động,
+            xem các sản phẩm gây quỹ và ủng hộ trực tiếp thông qua việc mua hàng. 
+            Tất cả số tiền thu được sẽ được dùng để tổ chức hoạt động thiện nguyện, 
+            trao quà và tạo nên một mùa Giáng sinh hạnh phúc hơn cho các em.
+        </p>
+
+        <p>
+            Sản phẩm gây quỹ bao gồm:móc khóa handmade, dây đeo CLB, cây thông kẽm nhung, 
+            cơm cháy, bánh tráng, sen đá, phụ kiện tóc… – đều là những vật phẩm ý nghĩa, 
+            giá rẻ, dễ thương và phù hợp với tinh thần sẻ chia.
+        </p>
+
+        <p>
+            Giao diện Website được xây dựng với tông màu Giáng sinh ấm áp, hiện đại, 
+            sử dụng HTML – CSS – JavaScript để tạo hiệu ứng tuyết rơi, đèn chớp 
+            và các tương tác động như: thêm vào giỏ hàng, tính tổng tiền, gửi đơn đặt hàng…
+        </p>
+
+        <p>
+            💖 <b>Hãy cùng chúng tôi lan tỏa yêu thương và mang mùa lễ an lành đến gần hơn với những mảnh đời khó khăn.</b>
+        </p>
+    </div>
+</section>
+
+        <!-- Sản phẩm -->
+        <section id="products">
+            <h2>🛍️ Sản phẩm gây quỹ</h2>
+            <div class="products-grid">
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhmockhoa.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Móc khóa handmade</div>
+                        <div class="product-price">25.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="1" data-name="Móc khóa handmade" data-price="25000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhdaydeo.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">Dây đeo CLB</div>
+                        <div class="product-price">30.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="2" data-name="Dây đeo CLB" data-price="30000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+				<div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhcomchay.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name"> Cơm cháy </div>
+                        <div class="product-price">30.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="3" data-name="cơm cháy " data-price="30000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+				<div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhcaythong.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name"> Cây Thông Kẽm Nhung </div>
+                        <div class="product-price">45.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="4" data-name="Cây Thông Kẽm Nhung " data-price="45000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+				<div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhgq1.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name"> bánh tráng </div>
+                        <div class="product-price">15.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="5" data-name="bánh tráng " data-price="15000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+				<div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhsenda.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name"> Sen đá </div>
+                        <div class="product-price">30.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="6" data-name="sen đá " data-price="30000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+				<div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhvotat.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name"> vớ họa tiết xinh xắn </div>
+                        <div class="product-price">12.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="7" data-name="vớ họa tiết xinh xắn " data-price="12000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+				<div class="product-card">
+                    <div class="product-image">
+                        <img src="images/anhnocaitoc.jpg">
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name"> Món Nơ, Cài, Kẹp Tóc Cho nữ </div>
+                        <div class="product-price">20.000 VNĐ</div>
+                        <button class="add-to-cart" data-id="8" data-name="Món Nơ, Cài, Kẹp Tóc Cho nữ " data-price="20000">Thêm vào giỏ</button>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Giỏ hàng -->
+        <section id="cart">
+            <h2>🛒 Giỏ hàng</h2>
+            <div class="cart-items">
+                <p class="empty-cart-message">Giỏ hàng trống</p>
+            </div>
+
+            <div class="cart-total">
+                Tổng tiền: <span id="total-amount">0</span> VNĐ
+            </div>
+
+            <button class="checkout-btn">Đặt hàng</button>
+        </section>
+
+        <!-- Popup thông báo -->
+        <div id="addCartAlert" class="alert-popup"></div>
+        <div id="orderAlert" class="alert-popup" style="background:#007bff;"></div>
+
+        <!-- Video -->
+        <section id="video">
+            <h2>🎬 Video</h2>
+            <div class="video-container">
+                <video controls>
+                    <source src="video/video1.mp4">
+                </video>
+            </div>
+        </section>
+
+        <!-- Slider hình ảnh -->
+        <section id="slider">
+            <h2>🖼 Hình ảnh hoạt động</h2>
+           <div class="slider-wrapper">
+        <div class="slider-track">
+        <img src="images/anh1.jpg">
+        <img src="images/anh2.jpg">
+        <img src="images/anh3.jpg">
+        <img src="images/anh4.jpg">
+        <img src="images/anh5.jpg">
+        <img src="images/anh6.jpg">
+        <img src="images/anh7.jpg">
+        <img src="images/anh8.jpg">
+        <img src="images/anh9.jpg">
+        <img src="images/anh10.jpg">
+        <img src="images/anh11.jpg">
+        <img src="images/anh12.jpg">
+        <img src="images/anh13.jpg">
+        <img src="images/anh14.jpg">
+        <img src="images/anh15.jpg">
+        <img src="images/anh16.jpg">
+        <img src="images/anh17.jpg">
+        <img src="images/anh18.jpg">
+        <img src="images/anh19.jpg">
+        <img src="images/anh20.jpg">
+    </div>
+</div>
+
+        </section>
+
+        <!-- Về chúng tôi -->
+        <section id="about">
+            <h2>ℹ️ Về chúng tôi</h2>
+            <div class="products-grid">
+
+                <div class="product-card">
+                    <div class="product-info">
+                        <h3>🎄 Câu lạc bộ Công Tác Xã Hội</h3>
+                        <p>Được thành lập từ năm 2010, CLB Công tác Xã hội – Đại học Văn Hiến là nơi kết nối những tấm lòng yêu thương và sẻ chia.</p>
+                        <p>Chúng tôi thực hiện nhiều hoạt động thiện nguyện với mục tiêu mang lại mùa Giáng sinh ấm áp cho trẻ em có hoàn cảnh khó khăn.</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-info">
+                        <h3>✨ Sứ mệnh</h3>
+                        <ul>
+                            <li>Lan tỏa tinh thần tương thân tương ái</li>
+                            <li>Hỗ trợ trẻ em khó khăn trên toàn quốc</li>
+                            <li>Phát triển kỹ năng sống cho sinh viên</li>
+                            <li>Tổ chức hoạt động thiện nguyện hàng năm</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-info">
+                        <h3>🏆 Thành tựu</h3>
+                        <ul>
+                            <li>13+ năm hoạt động</li>
+                            <li>50+ chương trình thiện nguyện</li>
+                            <li>1000+ trẻ em được hỗ trợ</li>
+                            <li>200+ thành viên tích cực</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Liên hệ -->
+        <section id="contact">
+            <h2>📞 Liên hệ</h2>
+            <div class="products-grid">
+
+                <div class="product-card">
+                    <div class="product-info" style="display:flex; align-items:center; gap:15px;">
+                        <div style="width:70px; height:70px; border-radius:50%; overflow:hidden; flex-shrink:0; border:3px solid white;">
+                            <img src="images/avatar.jpg" style="width:100%; height:100%; object-fit:cover;">
+                        </div>
+                        <div>
+                            <h3>👤 Đại diện chương trình</h3>
+                            <p><b>Hồ Thanh Hoàng</b></p>
+                            <p>MSSV: 231A010041</p>
+                            <p> Người lập trình Wed </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-info" style="display:flex; align-items:center; gap:15px;">
+                        <div style="width:70px; height:70px; border-radius:50%; overflow:hidden; flex-shrink:0; border:3px solid white;">
+                            <img src="images/logo2.jpg" style="width:100%; height:100%; object-fit:cover;">
+                        </div>
+                        <div>
+                            <h3>📱 Liên hệ</h3>
+                            <p>📞 0376583608</p>
+                            <p>📧 Thanhhoangac123.com</p>
+                            <p>💬 Zalo: 0376583608</p>
+                            <p>📷 Instagram: @clbctxh_vanhien</p>
+							
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <h3 style="margin-top:25px;">🗺 Địa điểm</h3>
+            <div class="video-container" style="padding: 20px; background: rgba(255,255,255,0.1); border-radius: 15px;">
+                <p style="text-align:center; color:white;">Trường Đại học Văn Hiến – 665 Điện Biên Phủ, Q.3, TP.HCM</p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2025 CLB Công Tác Xã Hội – Đại học Văn Hiến</p>
+    </footer>
+
+    <script>
+    // ========== CHATBOT ==========
+    const chatbotBtn = document.getElementById('chatbotBtn');
+    const chatbotWindow = document.getElementById('chatbotWindow');
+    const chatbotClose = document.getElementById('chatbotClose');
+    const chatbotSend = document.getElementById('chatbotSend');
+    const chatbotInput = document.getElementById('chatbotInput');
+    const chatbotBody = document.getElementById('chatbotBody');
+
+    chatbotBtn.addEventListener('click', () => chatbotWindow.classList.toggle('active'));
+    chatbotClose.addEventListener('click', () => chatbotWindow.classList.remove('active'));
+    chatbotSend.addEventListener('click', () => {
+        const msg = chatbotInput.value.trim();
+        if(!msg) return;
+        const userMsg = document.createElement('div');
+        userMsg.classList.add('chatbot-msg','user');
+        userMsg.textContent = msg;
+        chatbotBody.appendChild(userMsg);
+        chatbotInput.value='';
+        chatbotBody.scrollTop = chatbotBody.scrollHeight;
+
+        // Bot trả lời (ví dụ)
+        setTimeout(()=>{
+            const botMsg = document.createElement('div');
+            botMsg.classList.add('chatbot-msg','bot');
+            botMsg.textContent = 'Cảm ơn bạn! CLB sẽ phản hồi sớm.';
+            chatbotBody.appendChild(botMsg);
+            chatbotBody.scrollTop = chatbotBody.scrollHeight;
+        },800);
+    });
+
+    // ========== GIỎ HÀNG ==========
+    let cart = [];
+    const addBtns = document.querySelectorAll('.add-to-cart');
+    const cartItemsContainer = document.querySelector('.cart-items');
+    const totalAmount = document.getElementById('total-amount');
+    const checkoutBtn = document.querySelector('.checkout-btn');
+    const addCartAlert = document.getElementById('addCartAlert');
+    const orderAlert = document.getElementById('orderAlert');
+
+    function showAlert(element, message) {
+        element.textContent = message;
+        element.style.display = 'block';
+        setTimeout(()=>{ element.style.display='none'; }, 2000);
+    }
+
+    function renderCart() {
+        cartItemsContainer.innerHTML='';
+        if(cart.length===0){
+            cartItemsContainer.innerHTML='<p class="empty-cart-message">Giỏ hàng trống</p>';
+            totalAmount.textContent = '0';
+            return;
+        }
+        let total=0;
+        cart.forEach(item=>{
+            total += item.price*item.quantity;
+            const div = document.createElement('div');
+            div.classList.add('cart-item');
+            div.innerHTML = `
+                <div class="cart-item-info">
+                    <div class="cart-item-name">${item.name}</div>
+                    <div class="cart-item-price">${item.price} VNĐ</div>
+                </div>
+                <div class="cart-item-quantity">
+                    <button class="quantity-btn decrease">-</button>
+                    <span class="quantity">${item.quantity}</span>
+                    <button class="quantity-btn increase">+</button>
+                </div>
+                <button class="remove-item">Xóa</button>
+            `;
+            cartItemsContainer.appendChild(div);
+
+            const decreaseBtn = div.querySelector('.decrease');
+            const increaseBtn = div.querySelector('.increase');
+            const removeBtn = div.querySelector('.remove-item');
+
+            decreaseBtn.addEventListener('click', ()=>{
+                if(item.quantity>1) item.quantity--;
+                else cart = cart.filter(i=>i.id!==item.id);
+                renderCart();
+            });
+            increaseBtn.addEventListener('click', ()=>{
+                item.quantity++;
+                renderCart();
+            });
+            removeBtn.addEventListener('click', ()=>{
+                cart = cart.filter(i=>i.id!==item.id);
+                renderCart();
+            });
+        });
+        totalAmount.textContent = total;
+    }
+
+    addBtns.forEach(btn=>{
+        btn.addEventListener('click', ()=>{
+            const id = parseInt(btn.dataset.id);
+            const name = btn.dataset.name;
+            const price = parseInt(btn.dataset.price);
+            const exist = cart.find(i=>i.id===id);
+            if(exist) exist.quantity++;
+            else cart.push({id,name,price,quantity:1});
+            renderCart();
+            showAlert(addCartAlert, `${name} đã được thêm vào giỏ hàng!`);
+        });
+    });
+
+    checkoutBtn.addEventListener('click', ()=>{
+        if(cart.length===0){
+            showAlert(orderAlert, 'Giỏ hàng trống!');
+            return;
+        }
+        cart=[];
+        renderCart();
+        showAlert(orderAlert, 'Đặt hàng thành công! Cảm ơn bạn.');
+    });
+
+    // ========== HIỆU ỨNG TUYẾT ==========
+    const snowBg = document.getElementById('snow-background');
+    function createSnowflake(){
+        const flake = document.createElement('div');
+        flake.classList.add('snowflake');
+        flake.textContent = '❄';
+        flake.style.left = Math.random()*100+'vw';
+        flake.style.fontSize = Math.random()*10+10+'px';
+        flake.style.animationDuration = Math.random()*5+5+'s';
+        flake.style.opacity = Math.random();
+        snowBg.appendChild(flake);
+        setTimeout(()=>flake.remove(),10000);
+    }
+    setInterval(createSnowflake,200);
+    </script>
+
+</body>
+</html>
